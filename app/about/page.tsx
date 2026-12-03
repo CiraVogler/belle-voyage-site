@@ -78,6 +78,15 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section aria-labelledby="about-memorial-title" style={{ background: "#172a23", color: "#f3eee3", textAlign: "center", padding: "clamp(3rem, 7vw, 5rem) 1.5rem" }}>
+        <svg aria-hidden="true" viewBox="0 0 160 24" width="160" height="24" style={{ display: "block", margin: "0 auto 1.5rem" }}>
+          <path d="M5 12 H71 L80 3 L89 12 H155" stroke="#c3a36c" strokeWidth="0.8" fill="none" />
+        </svg>
+        <h2 id="about-memorial-title" style={{ color: "#c3a36c", fontSize: "0.7rem", letterSpacing: "0.24em", fontWeight: 400, margin: "0 0 1.25rem" }}>IN LOVING MEMORY</h2>
+        <p style={{ fontFamily: "Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.25rem, 3vw, 2rem)", lineHeight: 1.5, maxWidth: "34rem", margin: "0 auto 1.25rem" }}>To my grandfather, who gave meaning to the very thing we help others to find.</p>
+        <p style={{ color: "#c3a36c", fontSize: "0.85rem", lineHeight: 1.6, margin: 0 }}>Forever in the heart of everything we build.</p>
+      </section>
+
       <footer className="about-footer">
         <Link href="/">← Back to home</Link>
         <span>BELLE VOYAGE ESTATES</span>
