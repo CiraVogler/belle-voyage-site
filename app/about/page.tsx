@@ -83,7 +83,7 @@ export default function AboutPage() {
           <path d="M5 12 H71 L80 3 L89 12 H155" stroke="#c3a36c" strokeWidth="0.8" fill="none" />
         </svg>
         <h2 id="about-memorial-title" style={{ color: "#c3a36c", fontSize: "0.7rem", letterSpacing: "0.24em", fontWeight: 400, margin: "0 0 1.25rem" }}>IN LOVING MEMORY</h2>
-        <p style={{ fontFamily: "Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.25rem, 3vw, 2rem)", lineHeight: 1.5, maxWidth: "34rem", margin: "0 auto 1.25rem" }}>To my grandfather, who gave meaning to the very thing we help others to find.</p>
+        <p style={{ fontFamily: "Georgia, serif", fontStyle: "italic", fontSize: "clamp(1.25rem, 3vw, 2rem)", lineHeight: 1.5, maxWidth: "34rem", margin: "0 auto 1.25rem" }}>To Richard Dumala, who gave meaning to the very thing we help others to find.</p>
         <p style={{ color: "#c3a36c", fontSize: "0.85rem", lineHeight: 1.6, margin: 0 }}>Forever in the heart of everything we build.</p>
       </section>
 
